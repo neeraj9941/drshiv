@@ -1,0 +1,9 @@
+<svg width="720" height="420" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Opening Soon Branch Placeholder</title>
+  <desc id="desc">Placeholder for upcoming clinic branch.</desc>
+  <rect width="720" height="420" fill="#FDF2E4"/>
+  <rect x="96" y="100" width="528" height="250" rx="22" fill="#FFFFFF" stroke="#E5C28E" stroke-width="4" stroke-dasharray="12 10"/>
+  <text x="360" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#B26A00">Opening Soon</text>
+  <text x="360" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0E2A36">Chennai Branch</text>
+  <text x="360" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#115E59">Future Clinic Slot</text>
+</svg>

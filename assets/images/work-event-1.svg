@@ -1,0 +1,18 @@
+<svg width="900" height="600" viewBox="0 0 900 600" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Work and Event Slot</title>
+  <desc id="desc">Placeholder slot for clinic work or event image.</desc>
+  <defs>
+    <linearGradient id="slotbg" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16283A"/>
+      <stop offset="1" stop-color="#223C5A"/>
+    </linearGradient>
+    <linearGradient id="slotgold" x1="70" y1="86" x2="830" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7D89A"/>
+      <stop offset="1" stop-color="#B98B2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#slotbg)"/>
+  <rect x="70" y="86" width="760" height="428" rx="24" stroke="url(#slotgold)" stroke-width="6" stroke-dasharray="14 10" fill="#122437"/>
+  <text x="450" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" fill="#EFD29A">Upload Work / Event Image</text>
+  <text x="450" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#BFD0E3">Replace this with your actual poster or clinical work visual</text>
+</svg>

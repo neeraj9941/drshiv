@@ -1,0 +1,27 @@
+<svg width="960" height="760" viewBox="0 0 960 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Doctor Portrait Placeholder</title>
+  <desc id="desc">Placeholder illustration for doctor portrait.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF8F5"/>
+      <stop offset="1" stop-color="#F8E7C8"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="260" y1="170" x2="700" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDE7EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="760" fill="url(#bg)"/>
+  <circle cx="480" cy="220" r="120" fill="#FFE5C6"/>
+  <rect x="300" y="320" width="360" height="340" rx="42" fill="url(#coat)"/>
+  <rect x="388" y="340" width="184" height="250" rx="28" fill="#115E59" fill-opacity="0.12"/>
+  <circle cx="438" cy="214" r="12" fill="#1A2A33"/>
+  <circle cx="522" cy="214" r="12" fill="#1A2A33"/>
+  <path d="M430 272C447 295 513 295 530 272" stroke="#1A2A33" stroke-width="10" stroke-linecap="round"/>
+  <path d="M372 170C404 134 449 116 480 116C511 116 556 134 588 170" stroke="#1A2A33" stroke-width="24" stroke-linecap="round"/>
+  <rect x="112" y="86" width="280" height="66" rx="33" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="252" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#115E59">Doctor Image Slot</text>
+  <rect x="582" y="606" width="278" height="96" rx="18" fill="#FFFFFF" fill-opacity="0.94"/>
+  <text x="721" y="645" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#0E2A36">Replace with final photo</text>
+  <text x="721" y="674" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#4A5C66">assets/images/doctor-hero.svg</text>
+</svg>

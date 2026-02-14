@@ -1,0 +1,11 @@
+<svg width="720" height="420" viewBox="0 0 720 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Pammal Branch Placeholder</title>
+  <desc id="desc">Placeholder image for Pammal branch of Dr.Shivz Dental Home.</desc>
+  <rect width="720" height="420" fill="#EAF4FB"/>
+  <rect x="120" y="120" width="480" height="230" rx="14" fill="#FFFFFF" stroke="#BFD3DF" stroke-width="4"/>
+  <rect x="170" y="160" width="380" height="70" rx="10" fill="#F7E5C5"/>
+  <text x="360" y="206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#0E2A36">Pammal Branch</text>
+  <rect x="170" y="254" width="182" height="66" rx="8" fill="#D4E7F4"/>
+  <rect x="370" y="254" width="182" height="66" rx="8" fill="#D4E7F4"/>
+  <text x="360" y="58" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#115E59">Clinic Image Placeholder</text>
+</svg>

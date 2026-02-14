@@ -1,0 +1,18 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Dr.Shivz Dental Home OG Image</title>
+  <desc id="desc">Open graph fallback image for homepage.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E4E54"/>
+      <stop offset="1" stop-color="#E3B55E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="72" y="92" width="660" height="446" rx="34" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="122" y="195" font-family="Arial, Helvetica, sans-serif" font-size="58" fill="#0E2A36">Dr.Shivz Dental Home</text>
+  <text x="122" y="262" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#115E59">Dentist in Chennai</text>
+  <text x="122" y="332" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#2E4654">Advanced Dentistry. Trusted Care.</text>
+  <text x="122" y="390" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#2E4654">Pammal | Chitlapakkam | Chennai (Opening Soon)</text>
+  <rect x="122" y="432" width="270" height="66" rx="33" fill="#B26A00"/>
+  <text x="257" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#FFFFFF">Book Appointment</text>
+</svg>
